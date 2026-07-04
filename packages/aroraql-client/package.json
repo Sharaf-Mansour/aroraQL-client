@@ -1,0 +1,36 @@
+{
+  "name": "aroraql-client",
+  "version": "0.1.0",
+  "description": "Supabase-inspired, type-safe fluent query builder that turns chained calls into a JSON payload and POSTs it to your AroraQL endpoint",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "bun": "./src/index.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "src"],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "fluent",
+    "query-builder",
+    "json",
+    "typescript",
+    "type-safe",
+    "supabase",
+    "rest",
+    "aroraql"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
